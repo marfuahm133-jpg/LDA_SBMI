@@ -1,6 +1,6 @@
 # LDA_SBMI
 
-Code and data for the article *Mapping Digital Servitization, Ethical Leadership, and Dynamic Capabilities: A Topic-Modeling Study Relevant to Sustainable Business Model Innovation*.
+*Mapping Digital Servitization, Ethical Leadership, and Dynamic Capabilities: A Topic-Modeling Study Relevant to Sustainable Business Model Innovation*.
 
 The study fits a Latent Dirichlet Allocation (LDA) model to the full texts of 240 publications (80 each retrieved with "digital servitization", "ethical leadership" and "dynamic capabilities") and validates the topics with coherence, stability, sensitivity and robustness checks.
 
